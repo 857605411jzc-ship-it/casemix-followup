@@ -1,6 +1,6 @@
 # CaseMix
 
-Analysis code and an offline calculator for case composition under incomplete follow-up. [Archived release 1.0.0](https://doi.org/10.5281/zenodo.24777234)
+Analysis code and an offline calculator for case composition under incomplete follow-up. [Archived release 1.0.1](https://doi.org/10.5281/zenodo.24778800)
 
 Extract `CaseMix_Analysis_Code.zip` and follow the included README. Run `python verify.py` to check file integrity.
 
