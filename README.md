@@ -1,8 +1,10 @@
 # CaseMix
 
-Analysis code and an offline calculator for case composition under incomplete follow-up. [Archived release 1.0.1](https://doi.org/10.5281/zenodo.24778800)
+Analysis code and an offline calculator for case composition under incomplete follow-up.
 
-Extract `CaseMix_Analysis_Code.zip` and follow the included README. Run `python verify.py` to check file integrity.
+Current version: [1.1.1](https://doi.org/10.5281/zenodo.24977058). Previous archive: [1.0.1](https://doi.org/10.5281/zenodo.24778800).
+
+Extract `CaseMix_v1.1.1.zip` and follow the included README. Install the dependencies and run `python run.py`.
 
 The Dutch and Thai cohorts also contributed to a [related study of repeat cough reporting](https://doi.org/10.5281/zenodo.24459617).
 
